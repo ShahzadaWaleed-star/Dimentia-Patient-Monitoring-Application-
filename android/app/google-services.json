@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302137931388",
+    "project_id": "memor-aid-caregiver",
+    "storage_bucket": "memor-aid-caregiver.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302137931388:android:ab8bb18fd3e55a9bbe3bf9",
+        "android_client_info": {
+          "package_name": "com.example.hci_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1e9T4D-ix4hU-RwG1TTjjwQf8Eizb2ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
